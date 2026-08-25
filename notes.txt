@@ -1,2 +1,0 @@
-Personal notes for the bank app project.
-This file should stay on my computer but not in the repository.
